@@ -1,3 +1,197 @@
-.section-3{
+@use "../abstracts/variables" as *;
+@use "../abstracts/function" as *;
 
+.section-3 {
+    padding: to-rem(60) to-rem(30);
+
+    .heading-grids {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: to-rem(20);
+        margin-bottom: to-rem(60);
+
+        @for $i from 1 through 4 {
+            .heading-grid--#{$i} {
+                position: relative;
+                display: flex;
+                align-items: flex-end;
+                min-height: to-rem(350);
+                border-radius: to-rem(6);
+                overflow: hidden;
+                background-image: url("../assets/images/#{$i}.jpg");
+                background-size: cover;
+                background-position: center;
+                background-repeat: no-repeat;
+
+                &::after {
+                    content: "";
+                    position: absolute;
+                    inset: 0;
+                    pointer-events: none;
+                }
+
+                .grid-content {
+                    position: relative;
+                    z-index: 1;
+                    padding: to-rem(20);
+                    color: white;
+
+                    .grid-date {
+                        font-size: to-rem(13);
+                        opacity: 0.85;
+                        margin-bottom: to-rem(8);
+                    }
+
+                    .grid-para {
+                        font-size: to-rem(18);
+                        font-weight: 600;
+                        margin: 0;
+                    }
+                }
+            }
+        }
+    }
+
+    .content-columns {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: to-rem(40);
+    }
+
+    .recent-grids-section {
+        .post-heading {
+            padding: 30px 0px;
+        }
+        .recent-grids {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: to-rem(20);
+
+            @for $i from 1 through 5 {
+                .recent-grid--#{$i} {
+                    position: relative;
+                    display: flex;
+                    align-items: flex-end;
+                    min-height: to-rem(350);
+                    border-radius: to-rem(6);
+                    overflow: hidden;
+                    background-image: url("../assets/images/#{$i}.jpg");
+                    background-size: cover;
+                    background-position: center;
+                    background-repeat: no-repeat;
+
+                    &::after {
+                        content: "";
+                        position: absolute;
+                        inset: 0;
+                        pointer-events: none;
+                    }
+
+                    .grid-content {
+                        position: relative;
+                        z-index: 1;
+                        padding: to-rem(18);
+                        color: white;
+
+                        .grid-date {
+                            font-size: to-rem(13);
+                            opacity: 0.85;
+                            margin-bottom: to-rem(8);
+                        }
+
+                        .grid-para {
+                            font-size: to-rem(16);
+                            font-weight: 600;
+                            margin: 0;
+                        }
+                    }
+                }
+            }
+
+            .recent-grid--1 {
+                min-height: to-rem(350);
+            }
+        }
+    }
+
+    .popular-grids-section {
+        .post-heading {
+            padding: 30px 0px;
+        }
+        .popular-grids {
+            display: flex;
+            flex-direction: column;
+            gap: to-rem(20);
+
+            @for $i from 1 through 5 {
+                .popular-grid--#{$i} {
+                    display: flex;
+                    align-items: flex-start;
+                    gap: to-rem(14);
+
+                    &::before {
+                        content: "";
+                        flex-shrink: 0;
+                        width: to-rem(64);
+                        height: to-rem(64);
+                        border-radius: to-rem(6);
+                        background-image: url("../assets/images/#{$i}.jpg");
+                        background-size: cover;
+                        background-position: center;
+                        background-color: black;
+                    }
+
+                    .grid-content {
+                        display: flex;
+                        flex-direction: column;
+                        gap: to-rem(6);
+
+                        .grid-date {
+                            font-size: to-rem(12);
+                            color: #8a8a8a;
+                        }
+
+                        .grid-para {
+                            font-size: to-rem(14);
+                            font-weight: 600;
+                            margin: 0;
+                            color: #1a1a1a;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (min-width: $desktop) {
+    .section-3 {
+        .heading-grids {
+            grid-template-columns: repeat(2, 1fr);
+            grid-template-rows: repeat(2, 1fr);
+        }
+
+        .content-columns {
+            grid-template-columns: 2fr 1fr;
+            align-items: start;
+        }
+
+        .adjustable {
+            display: flex;
+            gap: to-rem(20);
+            .recent-grids-section {
+                width: 70%;
+                .recent-grids {
+                    grid-template-columns: repeat(2, 1fr);
+
+                    .recent-grid--1 {
+                        grid-column: 1 / -1;
+                    }
+                }
+            }
+            .popular-grids-section{
+                width: 30%;
+            }
+        }
+    }
 }

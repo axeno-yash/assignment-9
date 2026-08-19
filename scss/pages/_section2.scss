@@ -1,76 +1,83 @@
 @use "../abstracts/variables" as *;
+@use "../abstracts/function" as *;
 
 .section-2 {
     height: fit-content;
     background-color: #657df9;
-    padding: 100px 30px;
+    padding: to-rem(100) to-rem(30);
+
     .cards {
         display: flex;
         flex-direction: column;
         align-items: center;
         justify-content: center;
-        gap: 30px;
+        gap: to-rem(30);
         width: 100%;
+
         .cards__card {
             display: flex;
             flex-direction: column;
-            gap: 30px;
-            padding: 30px;
+            gap: to-rem(30);
+            padding: to-rem(30);
             background-color: white;
             color: black;
-            width: 320px;
+            width: to-rem(320);
 
             .cards__card-heading {
-                padding: 20px;
+                padding: to-rem(20);
                 border-radius: 50%;
-                border: 1px solid black;
+                border: to-rem(1) solid black;
                 width: fit-content;
                 align-self: center;
-                outline: 1px solid black;
-                outline-offset: 6px;
+                outline: to-rem(1) solid black;
+                outline-offset: to-rem(6);
 
                 .cards__card-price {
-                    font-size: 45px;
+                    font-size: to-rem(45);
                 }
             }
 
             .cards__card--horizontal-line {
                 display: flex;
                 align-items: center;
-                gap: 16px;
+                gap: to-rem(16);
                 margin: 0;
-                font-size: 25px;
+                font-size: to-rem(25);
             }
 
             .cards__card--horizontal-line::before,
             .cards__card--horizontal-line::after {
                 content: "";
                 flex: 1;
-                height: 2px;
+                height: to-rem(2);
                 background: #e0a458;
             }
 
             .cards__card-features {
                 display: flex;
                 flex-direction: column;
-                gap: 10px;
+                gap: to-rem(10);
+
                 .cards__card-feature {
                     display: flex;
                     justify-content: space-between;
+
                     .cards__card-feature-head {
-                        font-size: 16px;
+                        font-size: to-rem(16);
                         font-weight: lighter;
                     }
+
                     .cards__card-feature-img {
-                        width: 15px;
+                        width: to-rem(15);
                     }
                 }
             }
+
             .cards__card-button {
                 border: none;
-                padding: 10px 17px;
-                border-radius: 30px;
-                font-size: 18px;
+                padding: to-rem(10) to-rem(17);
+                border-radius: to-rem(30);
+                font-size: to-rem(18);
                 font-weight: bold;
                 cursor: pointer;
             }
@@ -80,77 +87,87 @@
             .cards__card-heading {
                 background-color: #ffd663;
                 color: white;
-                border: 2px solid #f1bf36;
-                outline: 2px solid #f1bf36;
+                border: to-rem(2) solid #f1bf36;
+                outline: to-rem(2) solid #f1bf36;
             }
+
             .cards__card--horizontal-line::before,
             .cards__card--horizontal-line::after {
                 content: "";
                 flex: 1;
-                height: 2px;
+                height: to-rem(2);
                 background: #ffd663;
             }
+
             .cards__card-button {
                 background: white;
-                border: 2px solid #ffd663;
+                border: to-rem(2) solid #ffd663;
                 color: #ffd663;
             }
         }
+
         .cards__card--2 {
             position: relative;
             overflow: hidden;
+
             .ribbon {
                 position: absolute;
-                top: 21px;
-                left: -40px;
-                width: 160px;
-                padding: 8px 0;
+                top: to-rem(21);
+                left: to-rem(-40);
+                width: to-rem(160);
+                padding: to-rem(8) 0;
                 background-color: #8b5cf6;
-                box-shadow: 0 0 5px black;
+                box-shadow: 0 0 to-rem(5) black;
                 transform: rotate(-45deg);
                 text-align: center;
 
                 span {
                     color: white;
                     font-weight: 700;
-                    font-size: 13px;
+                    font-size: to-rem(13);
                 }
             }
+
             .cards__card-heading {
                 background-color: #a26bfa;
                 color: white;
-                border: 2px solid #8539ff;
-                outline: 2px solid #8539ff;
+                border: to-rem(2) solid #8539ff;
+                outline: to-rem(2) solid #8539ff;
             }
+
             .cards__card--horizontal-line::before,
             .cards__card--horizontal-line::after {
                 content: "";
                 flex: 1;
-                height: 2px;
+                height: to-rem(2);
                 background: #a26bfa;
             }
+
             .cards__card-button {
                 background: #a26bfa;
                 color: white;
             }
         }
+
         .cards__card--3 {
             .cards__card-heading {
                 background-color: #43ef8b;
                 color: white;
-                border: 2px solid #10d261;
-                outline: 2px solid #10d261;
+                border: to-rem(2) solid #10d261;
+                outline: to-rem(2) solid #10d261;
             }
+
             .cards__card--horizontal-line::before,
             .cards__card--horizontal-line::after {
                 content: "";
                 flex: 1;
-                height: 2px;
+                height: to-rem(2);
                 background: #43ef8b;
             }
+
             .cards__card-button {
                 background: white;
-                border: 2px solid #43ef8b;
+                border: to-rem(2) solid #43ef8b;
                 color: #43ef8b;
             }
         }
