@@ -1,10 +1,10 @@
 @use "sass:map";
 
-.section--1 {
+.section-1 {
     background: linear-gradient(to right, #dcdcdc 50%, #ffffff 50%);
     .boxes {
         position: relative;
-        margin: 40px auto;
+        padding: 40px auto;
         height: 90vh;
         .boxes__box {
             position: absolute;
@@ -20,6 +20,8 @@
                 height: 50%;
                 background-size: cover;
                 background-position: center;
+                border-top-left-radius: 20px;
+                border-top-right-radius: 20px;
             }
 
             &-content {
