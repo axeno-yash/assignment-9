@@ -1,0 +1,89 @@
+* {
+  overflow-y: hidden;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Gill Sans";
+}
+
+.section--1 {
+  background: linear-gradient(to right, #dcdcdc 50%, #ffffff 50%);
+}
+.section--1 .boxes {
+  position: relative;
+  margin: 40px auto;
+  height: 90vh;
+}
+.section--1 .boxes .boxes__box {
+  position: absolute;
+  width: 300px;
+  height: 400px;
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  border: 1px solid black;
+  border-radius: 20px;
+  box-shadow: 0px 0px 15px 2px black;
+}
+.section--1 .boxes .boxes__box-image {
+  height: 50%;
+  background-size: cover;
+  background-position: center;
+}
+.section--1 .boxes .boxes__box-content {
+  height: 50%;
+  padding: 16px;
+}
+.section--1 .boxes .boxes__box-content .content-para {
+  padding-top: 10px;
+}
+.section--1 .boxes .boxes__box--1 {
+  cursor: pointer;
+}
+.section--1 .boxes .boxes__box--1 .boxes__box-image {
+  background-image: url("../assets/images/1.jpg");
+}
+.section--1 .boxes .boxes__box--2 {
+  cursor: pointer;
+}
+.section--1 .boxes .boxes__box--2 .boxes__box-image {
+  background-image: url("../assets/images/2.jpg");
+}
+.section--1 .boxes .boxes__box--3 {
+  cursor: pointer;
+}
+.section--1 .boxes .boxes__box--3 .boxes__box-image {
+  background-image: url("../assets/images/3.jpg");
+}
+.section--1 .boxes .boxes__box--4 {
+  cursor: pointer;
+}
+.section--1 .boxes .boxes__box--4 .boxes__box-image {
+  background-image: url("../assets/images/4.jpg");
+}
+.section--1 .boxes .boxes__box[data-slot="1"] {
+  top: calc(40% + 16px);
+  left: calc(50% + 16px);
+  transform: translate(-50%, -50%);
+  z-index: 1;
+}
+.section--1 .boxes .boxes__box[data-slot="2"] {
+  top: calc(40% + 32px);
+  left: calc(50% + 32px);
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}
+.section--1 .boxes .boxes__box[data-slot="3"] {
+  top: calc(40% + 48px);
+  left: calc(50% + 48px);
+  transform: translate(-50%, -50%);
+  z-index: 3;
+}
+.section--1 .boxes .boxes__box[data-slot="4"] {
+  top: calc(40% + 64px);
+  left: calc(50% + 64px);
+  transform: translate(-50%, -50%);
+  z-index: 4;
+}
+
+/*# sourceMappingURL=main.css.map */

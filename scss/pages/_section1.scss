@@ -1,0 +1,52 @@
+@use "sass:map";
+
+.section--1 {
+    background: linear-gradient(to right, #dcdcdc 50%, #ffffff 50%);
+    .boxes {
+        position: relative;
+        margin: 40px auto;
+        height: 90vh;
+        .boxes__box {
+            position: absolute;
+            width: 300px;
+            height: 400px;
+            display: flex;
+            flex-direction: column;
+            background-color: white;
+            border: 1px solid black;
+            border-radius: 20px;
+            box-shadow: 0px 0px 15px 2px black;
+            &-image {
+                height: 50%;
+                background-size: cover;
+                background-position: center;
+            }
+
+            &-content {
+                height: 50%;
+                padding: 16px;
+                .content-para{
+                    padding-top: 10px;
+                }
+            }
+        }
+
+        @for $i from 1 through 4 {
+            .boxes__box--#{$i} {
+                cursor: pointer;
+                .boxes__box-image {
+                    background-image: url("../assets/images/#{$i}.jpg");
+                }
+            }
+        }
+
+        @for $i from 1 through 4 {
+            .boxes__box[data-slot="#{$i}"] {
+                top: calc(40% + #{$i * 16px});
+                left: calc(50% + #{$i * 16px});
+                transform: translate(-50%, -50%);
+                z-index: $i;
+            }
+        }
+    }
+}
